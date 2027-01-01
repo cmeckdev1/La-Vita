@@ -7,6 +7,45 @@
   <title>La Vita | Signature Outdoor Environments</title>
   <link rel="stylesheet" href="assets/homepage-design.css">
   <link rel="stylesheet" href="assets/inner.css">
+  <link rel="stylesheet" href="assets/footer-links.css">
+  <style>
+    .service-video-dialog {
+      box-sizing: border-box;
+      width: min(28rem, calc(100% - 2rem));
+      max-height: calc(100dvh - 2rem);
+      margin: auto;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: #fff;
+    }
+    .service-video-dialog::backdrop { background: rgba(16, 27, 25, .85); }
+    .service-video-dialog form { display: flex; justify-content: flex-end; margin: 0 0 .25rem; }
+    .service-video-dialog button {
+      min-height: 44px;
+      padding: .25rem .6rem;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font-size: .8rem;
+      cursor: pointer;
+    }
+    .service-video-dialog :is(button, a):focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+    .service-video-dialog iframe {
+      display: block;
+      width: 100%;
+      height: min(38rem, max(0px, calc(100dvh - 7rem)));
+      border: 0;
+    }
+    .service-video-dialog > a {
+      display: block;
+      width: fit-content;
+      margin: .25rem auto 0;
+      padding: .25rem .5rem;
+      font-size: .8rem;
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body class="wired-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -69,18 +108,35 @@
       <div class="project-grid">
         <article class="project project-wide reveal" data-category="residential">
           <img src="assets/pool.webp" alt="Concept visual for a private estate pool landscape">
-          <div class="project-overlay"><p>Private estate · Landscape + pool</p><h3>Waterline Residence</h3><a href="La-Vita-Gallery.html#gallery-grid">Explore the gallery <span>↗</span></a></div>
+          <div class="project-overlay"><p>Private estate · Landscape + pool</p><h3>Waterline Residence</h3><a href="La-Vita-Gallery.html#waterline-residence">View in gallery <span>↗</span></a></div>
           <span class="draft-label">Concept placement</span>
         </article>
         <article class="project reveal" data-category="softscape">
           <img src="assets/garden.webp" alt="Concept visual for a layered villa softscape garden">
-          <div class="project-overlay"><p>Villa garden · Softscape</p><h3>Garden of Layers</h3><a href="#softscape">Explore planting <span>↗</span></a></div>
+          <div class="project-overlay"><p>Villa garden · Softscape</p><h3>Garden of Layers</h3><a href="La-Vita-Gallery.html#garden-of-layers">View in gallery <span>↗</span></a></div>
           <span class="draft-label">Concept placement</span>
         </article>
         <article class="project reveal" data-category="hospitality">
           <img src="assets/resort.webp" alt="Concept visual for a resort pool and landscape">
-          <div class="project-overlay"><p>Hospitality · Resort landscape</p><h3>Arrival at Water</h3><a href="La-Vita-Hotels-and-Resorts.html">Explore hospitality <span>↗</span></a></div>
+          <div class="project-overlay"><p>Hospitality · Resort landscape</p><h3>Arrival at Water</h3><a href="La-Vita-Gallery.html#arrival-at-water">View in gallery <span>↗</span></a></div>
           <span class="draft-label">Concept placement</span>
+        </article>
+        <article class="project reveal" data-category="residential">
+          <img src="assets/selected-work/the-meadows.webp" alt="The Meadows pool and outdoor dining pavilion" loading="lazy">
+          <div class="project-overlay"><p>Residences</p><h3>The Meadows</h3><a href="La-Vita-Gallery.html#the-meadows">View in gallery <span>↗</span></a></div>
+        </article>
+        <article class="project reveal" data-category="residential">
+          <img src="assets/selected-work/palm-lined-pool-garden.webp" alt="Pool garden with palms and a terrace" loading="lazy">
+          <div class="project-overlay"><p>Residences</p><h3>Palm-Lined Pool Garden</h3><a href="La-Vita-Gallery.html#palm-lined-pool-garden">View in gallery <span>↗</span></a></div>
+        </article>
+        <article class="project reveal" data-category="hospitality">
+          <img src="assets/selected-work/waterfront-pool-terrace.webp" alt="Waterfront pool terrace design reference" loading="lazy">
+          <div class="project-overlay"><p>Hospitality</p><h3>Waterfront Pool Terrace</h3><a href="La-Vita-Gallery.html#waterfront-pool-terrace">View in gallery <span>↗</span></a></div>
+          <span class="draft-label">Design reference</span>
+        </article>
+        <article class="project project-palm-court reveal" data-category="softscape">
+          <img src="assets/selected-work/palm-garden-court.webp" alt="Palms framing clipped hedges and a paved garden court" loading="lazy">
+          <div class="project-overlay"><p>Softscape</p><h3>Palm Garden Court</h3><a href="La-Vita-Gallery.html#palm-garden-court">View in gallery <span>↗</span></a></div>
         </article>
       </div>
       <div class="work-foot"><p>Each live project page should combine the brief, 3D direction, construction journey, finished photography and measurable scope.</p><a class="button button-outline" href="La-Vita-Gallery.html">View all projects</a></div>
@@ -90,17 +146,17 @@
       <div class="section-number">03 / Expertise</div>
       <div class="services-title"><p class="kicker">One vision. One team.</p><h2>Complete outdoor<br><em>design &amp; delivery.</em></h2></div>
       <div class="service-list">
-        <details open><summary><span>01</span><b>Landscape Design &amp; Build</b><i>+</i></summary><div><p>Site-responsive concepts, material palettes, technical coordination and complete landscape construction.</p><a href="La-Vita-Landscape.html">Explore landscape design →</a></div></details>
-        <details><summary><span>02</span><b>Swimming Pools &amp; Wellness</b><i>+</i></summary><div><p>Architectural pools, infinity edges, jacuzzis, shallow lounges, temperature control and coordinated plant rooms.</p><a href="La-Vita-Swimming-Pools.html">Plan your pool →</a></div></details>
-        <details><summary><span>03</span><b>Softscape &amp; Planting</b><i>+</i></summary><div><p>Climate-wise plant design, specimen trees, soil preparation, irrigation, nursery selection, installation and establishment care.</p><a href="#softscape">Explore softscape →</a></div></details>
-        <details><summary><span>04</span><b>Hardscape &amp; Outdoor Structures</b><i>+</i></summary><div><p>Natural stone, decking, levels, boundary treatments, pergolas, cabanas, outdoor kitchens and fire features.</p><a href="#contact">Discuss the scope →</a></div></details>
+        <details open><summary><span>01</span><b>Landscape Design &amp; Build</b><i>+</i></summary><div><p>Site-responsive concepts, material palettes, technical coordination and complete landscape construction.</p><a href="La-Vita-Landscape.html" data-video-reel="Dc9IebklWT7">Explore landscape design →</a></div></details>
+        <details><summary><span>02</span><b>Swimming Pools &amp; Wellness</b><i>+</i></summary><div><p>Architectural pools, infinity edges, jacuzzis, shallow lounges, temperature control and coordinated plant rooms.</p><a href="La-Vita-Swimming-Pools.html" data-video-reel="DZjLNH2o0ei">Plan your pool →</a></div></details>
+        <details><summary><span>03</span><b>Softscape &amp; Planting</b><i>+</i></summary><div><p>Climate-wise plant design, specimen trees, soil preparation, irrigation, nursery selection, installation and establishment care.</p><a href="#softscape" data-video-reel="DUWAzpokvWu">Explore softscape →</a></div></details>
+        <details><summary><span>04</span><b>Hardscape &amp; Outdoor Structures</b><i>+</i></summary><div><p>Natural stone, decking, levels, boundary treatments, pergolas, cabanas, outdoor kitchens and fire features.</p><a href="#contact" data-video-reel="DNskVb84vX7">Discuss the scope →</a></div></details>
         <details><summary><span>05</span><b>Water, Lighting &amp; Irrigation</b><i>+</i></summary><div><p>Water features, efficient irrigation and warm architectural lighting designed as part of the landscape—not added later.</p><a href="#contact">Speak to the team →</a></div></details>
         <details><summary><span>06</span><b>Renovation &amp; Aftercare</b><i>+</i></summary><div><p>Landscape and pool transformation, technical upgrades, seasonal care and planned maintenance.</p><a href="La-Vita-Garden-Maintenance.html">Explore garden care →</a></div></details>
       </div>
     </section>
 
     <section class="softscape" id="softscape">
-      <div class="softscape-image reveal"><img src="assets/garden.webp" alt="Concept visual of a richly layered UAE villa garden"><span>Planting as architecture</span></div>
+      <div class="softscape-image reveal"><img src="assets/Softscapes.webp" alt="Concept visual of a villa garden with palms, flowering borders, and a curved lawn beside a stone path"><span>Planting as architecture</span></div>
       <div class="softscape-copy">
         <p class="section-number">04 / Softscape</p>
         <p class="kicker">Rooted in the UAE</p>
@@ -132,10 +188,12 @@
     <section class="render-story dark">
       <div class="render-copy"><p class="section-number">06 / See it before we build it</p><h2>From vision<br><em>to precision.</em></h2><p>Every major project is resolved through 3D visualisation before technical documentation and construction. On the live website, this section becomes an interactive “render to reality” comparison.</p><a class="text-link" href="#contact">Begin with a design consultation <span>→</span></a></div>
       <div class="render-frame">
-        <img src="assets/resort.webp" alt="Concept visual showing the intended location for a 3D render-to-reality comparison">
-        <div class="render-ui"><span>3D VISION</span><i></i><span>BUILT REALITY</span></div>
-        <button type="button" aria-label="Demonstration slider for render-to-reality comparison"><span>↔</span></button>
-        <small>Interactive module placement</small>
+        <img src="assets/resort.webp" alt="Photoreal concept of a resort pool with cabanas and a waterfront skyline">
+        <img class="render-study" src="assets/resort-design-study.png" alt="3D design study of the same resort pool, cabanas and waterfront skyline">
+        <div class="render-ui"><span>Photoreal concept</span></div>
+        <span class="render-divider" aria-hidden="true"><span>↔</span></span>
+        <input class="render-range" type="range" min="0" max="100" value="50"
+          aria-label="3D design study and photoreal concept comparison" aria-valuetext="50% 3D design study">
       </div>
     </section>
 
@@ -143,16 +201,23 @@
       <p class="section-number">07 / Sectors</p>
       <div class="sector-intro"><h2>Private worlds.<br><em>Destination landscapes.</em></h2><p>From intimate villa gardens to large estates and hospitality environments, scale changes—but the level of attention does not.</p></div>
       <div class="sector-grid">
-        <a href="La-Vita-Villas-and-Residences.html"><span>01</span><h3>Villas &amp;<br>Residences</h3><p>Personal outdoor environments designed around daily life.</p><i>↗</i></a>
-        <a href="La-Vita-Private-Estates-and-Palaces.html"><span>02</span><h3>Private Estates<br>&amp; Palaces</h3><p>Discreet, large-scale delivery with exacting detail.</p><i>↗</i></a>
-        <a href="La-Vita-Hotels-and-Resorts.html"><span>03</span><h3>Hotels &amp;<br>Resorts</h3><p>Memorable guest journeys shaped through landscape and water.</p><i>↗</i></a>
-        <a href="La-Vita-Commercial-and-Developments.html"><span>04</span><h3>Commercial &amp;<br>Developments</h3><p>Durable, maintainable landscapes with a distinct identity.</p><i>↗</i></a>
+        <a href="La-Vita-Villas-and-Residences.html"><img src="assets/sectors/contemporary-dubai-villa-garden.png" alt="" loading="lazy"><span>01</span><h3>Villas &amp;<br>Residences</h3><p>Personal outdoor environments designed around daily life.</p><i>↗</i></a>
+        <a href="La-Vita-Private-Estates-and-Palaces.html"><img src="assets/sectors/limestone-estate-arrival-garden.png" alt="" loading="lazy"><span>02</span><h3>Private Estates<br>&amp; Palaces</h3><p>Discreet, large-scale delivery with exacting detail.</p><i>↗</i></a>
+        <a href="La-Vita-Hotels-and-Resorts.html"><img src="assets/sectors/coastal-uae-resort-poolscape.png" alt="" loading="lazy"><span>03</span><h3>Hotels &amp;<br>Resorts</h3><p>Memorable guest journeys shaped through landscape and water.</p><i>↗</i></a>
+        <a href="La-Vita-Commercial-and-Developments.html"><img src="assets/sectors/contemporary-dubai-campus-promenade.png" alt="" loading="lazy"><span>04</span><h3>Commercial &amp;<br>Developments</h3><p>Durable, maintainable landscapes with a distinct identity.</p><i>↗</i></a>
       </div>
     </section>
 
     <section class="behind-build">
-      <div class="film-still"><img src="assets/pool.webp" alt="Concept visual for the Behind the Build film series"><button type="button" aria-label="Play sample Behind the Build film">▶</button><span>BEHIND THE BUILD · FILM 01</span></div>
-      <div class="film-copy"><p class="section-number">08 / Behind the build</p><h2>Beauty is the outcome.<br><em>Craft is the story.</em></h2><p>Short progress films reveal how La Vita coordinates excavation, pool structure, levels, stone, planting, lighting and finishing. This becomes a living proof library—not a hidden construction process.</p><a class="arrow-link" href="#process">Explore the build process <span>→</span></a></div>
+      <div class="film-still">
+        <video id="jumeirah-park-video" src="assets/jumeirah-park-showcase.mp4" poster="assets/jumeirah-park-poster.webp"
+          preload="none" playsinline aria-label="Jumeirah Park project showcase"></video>
+        <button class="film-play" type="button" aria-label="Play Jumeirah Park project showcase" aria-controls="jumeirah-park-video">
+          <span class="film-play-icon" aria-hidden="true">▶</span>
+        </button>
+        <span class="film-tag">Jumeirah Park · Project showcase</span>
+      </div>
+      <div class="film-copy"><p class="section-number">08 / Behind the build</p><h2>Beauty is the outcome.<br><em>Craft is the story.</em></h2><p>See the finished Jumeirah Park project and how the pool, planting and outdoor living spaces come together.</p><a class="arrow-link" href="#process">Explore the build process <span>→</span></a></div>
     </section>
 
     <section class="living section" id="studio">
@@ -186,6 +251,11 @@
     <div class="footer-bottom"><span>© 2026 La Vita Landscaping &amp; Pools LLC</span><span>Dubai · Abu Dhabi · UAE</span><a href="#top">Back to top ↑</a></div>
     </footer>
     <div class="mobile-actions"><a href="tel:+971543343417">Call La Vita</a><a href="La-Vita-Contact.html#enquiry">Start a project</a></div>
+  <dialog class="service-video-dialog" id="service-video" aria-label="Service video">
+    <form method="dialog"><button type="submit" autofocus>Close</button></form>
+    <div id="service-video-player"></div>
+    <a id="service-video-fallback" href="https://www.instagram.com/reel/Dc9IebklWT7/">Open on Instagram</a>
+  </dialog>
   <script>const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.13});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 
@@ -202,6 +272,40 @@ document.querySelectorAll('.service-list details').forEach(item=>item.addEventLi
   if(item.open)document.querySelectorAll('.service-list details').forEach(other=>{if(other!==item)other.open=false});
 }));
 
+const serviceVideoDialog = document.getElementById('service-video');
+const serviceVideoPlayer = document.getElementById('service-video-player');
+const serviceVideoFallback = document.getElementById('service-video-fallback');
+let serviceVideoTrigger;
+if (typeof serviceVideoDialog.showModal === 'function') {
+  document.querySelectorAll('[data-video-reel]').forEach(trigger => {
+    trigger.setAttribute('aria-haspopup', 'dialog');
+    trigger.addEventListener('click', event => {
+      if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+
+      const videoTitle = trigger.closest('details').querySelector('summary b').textContent.trim();
+      const reelUrl = 'https://www.instagram.com/reel/' + trigger.dataset.videoReel + '/';
+      serviceVideoTrigger = trigger;
+      serviceVideoDialog.setAttribute('aria-label', videoTitle);
+      serviceVideoFallback.href = reelUrl;
+      serviceVideoDialog.showModal();
+
+      const frame = document.createElement('iframe');
+      frame.title = videoTitle + ' on Instagram';
+      frame.src = reelUrl + 'embed/';
+      frame.allowFullscreen = true;
+      serviceVideoPlayer.replaceChildren(frame);
+    });
+  });
+
+  serviceVideoDialog.addEventListener('close', () => {
+    if (serviceVideoDialog.open) return;
+    serviceVideoPlayer.replaceChildren();
+    serviceVideoTrigger?.focus();
+    serviceVideoTrigger = undefined;
+  });
+}
+
 document.querySelector('.project-form')?.addEventListener('submit',event=>{
   event.preventDefault();
   const form=event.currentTarget;
@@ -210,16 +314,25 @@ document.querySelector('.project-form')?.addEventListener('submit',event=>{
   status.textContent='Draft interaction: connect this form to La Vita Zoho CRM before launch.';
 });
 
-document.querySelector('.film-still button')?.addEventListener('click',event=>{
-  event.currentTarget.textContent='✓';
-  document.querySelector('.film-still>span').textContent='VIDEO PLACEMENT · ADD LA VITA PROGRESS FILM';
+const showcaseVideo = document.getElementById('jumeirah-park-video');
+const showcasePlay = document.querySelector('.film-play');
+showcasePlay.addEventListener('click', () => {
+  showcaseVideo.controls = true;
+  showcaseVideo.play().catch(() => {
+    // Native controls let the visitor retry if playback could not start.
+  });
+  showcasePlay.hidden = true;
+  showcaseVideo.focus();
 });
 
-document.querySelector('.render-frame button')?.addEventListener('click',event=>{
-  const frame=event.currentTarget.closest('.render-frame');
-  frame.classList.toggle('demonstrated');
-  event.currentTarget.textContent=frame.classList.contains('demonstrated')?'✓':'↔';
-});
+const comparison = document.querySelector('.render-range');
+const updateComparison = () => {
+  comparison.closest('.render-frame').style.setProperty('--split', comparison.value + '%');
+  comparison.setAttribute('aria-valuetext', comparison.value + '% 3D design study');
+};
+comparison.addEventListener('input', updateComparison);
+window.addEventListener('pageshow', updateComparison);
+updateComparison();
 
 
 </script>

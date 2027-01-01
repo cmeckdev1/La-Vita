@@ -98,8 +98,8 @@ figcaption,.concept{font-size:10px;text-transform:uppercase;letter-spacing:.11em
 .enquiry label{display:grid;gap:6px;font-size:13px}.enquiry .span{grid-column:1/-1}
 .enquiry input,.enquiry select,.enquiry textarea{font:inherit;border:1px solid #87968d;background:#fff;padding:.75rem;color:var(--ink);width:100%;border-radius:0}
 .enquiry textarea{resize:vertical}.enquiry .status,.enquiry .quiet{margin:0;font-size:13px}.enquiry .status:empty{display:none}
-.inner footer{grid-template-columns:1.1fr 1.1fr 1fr 1fr;gap:24px}.inner footer .footer-links{display:grid;gap:8px;justify-content:start;align-content:start;align-items:start}.inner footer .footer-links a{text-decoration:underline;text-underline-offset:3px}
-.inner footer .footer-wording{margin:0}.inner .footer-bottom{align-items:flex-start}.inner footer .footer-bottom a{text-decoration:underline}
+.inner footer{grid-template-columns:1.1fr 1.1fr 1fr 1fr;gap:24px}.inner footer .footer-links{display:grid;gap:8px;justify-content:start;align-content:start;align-items:start}
+.inner footer .footer-wording{margin:0}.inner .footer-bottom{align-items:flex-start}
 @media(max-width:1100px){
   .inner .site-header,.wired-home .site-header{grid-template-columns:1fr auto}
   .site-header .menu-toggle{display:flex;align-items:center;gap:4px}.site-header .menu-toggle span{width:18px;height:1px;background:currentColor;display:block}.site-header .menu-toggle b{font-size:10px;padding-left:6px}
@@ -143,10 +143,11 @@ figcaption,.concept{font-size:10px;text-transform:uppercase;letter-spacing:.11em
 .journal-footer summary{display:list-item;list-style:disclosure-closed;padding:.8rem 0}
 .journal-footer details[open] summary{list-style:disclosure-open}
 .journal-footer ul{list-style:none;margin:0 0 1.25rem;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 24px}
-.journal-footer a{text-decoration:underline;text-underline-offset:3px}
+
 @media(max-width:860px){.about-hero-v2{min-height:0}.about-hero-v2>.wrap{padding-top:clamp(125px,22vw,154px);padding-bottom:clamp(52px,9vw,72px)}.inner .about-hero-v2 h1{font-size:clamp(2.35rem,6.9vw,3.6rem)}.about-proof dl>div{flex-direction:column-reverse;align-items:flex-start;justify-content:center;gap:7px}.about-values{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:570px){.about-proof dl{grid-template-columns:repeat(2,minmax(0,1fr))}.about-proof dl>div{min-height:92px;flex-direction:row-reverse;align-items:center;justify-content:flex-end;gap:8px;padding:13px 16px}.about-proof dl>div:nth-child(-n+2){border-bottom:1px solid #ffffff25}.about-proof dl>div:nth-child(2){border-inline-end:0}.about-proof dd{font-size:1.95rem}.about-proof dt{font-size:10px}.about-values,.stage-grid,.journal-footer ul{grid-template-columns:1fr}.stage-grid{gap:28px}}
 </style>
+  <link rel="stylesheet" href="assets/footer-links.css">
 </head>
 <body class="inner">
   <a class="skip-link" href="#main">Skip to content</a>

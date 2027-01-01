@@ -1,0 +1,26 @@
+footer :is(.footer-links a, .footer-bottom a, .journal-footer a, a.footer-link) {
+  position: relative;
+  width: fit-content;
+  text-decoration: none;
+}
+
+footer :is(.footer-links a, .footer-bottom a, .journal-footer a, a.footer-link)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: -3px;
+  height: 1px;
+  background: currentColor;
+  transition: right .3s ease;
+}
+
+footer :is(.footer-links a, .footer-bottom a, .journal-footer a, a.footer-link):is(:hover, :focus-visible)::after {
+  right: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  footer :is(.footer-links a, .footer-bottom a, .journal-footer a, a.footer-link)::after {
+    transition: none;
+  }
+}
